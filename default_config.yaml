@@ -1,0 +1,9 @@
+# Default settings copied to the user's local application data on first launch.
+upstream:
+  host: 127.0.0.1
+  port: 40000
+listeners:
+  domains: 41000
+  apps: 41001
+apps: []
+domains: []

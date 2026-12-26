@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.build-venv/
+
+# Local configuration, state and logs
+/config.yaml
+/ui.json
+*.log
+*.bak*
+*.orig
+
+# Build outputs
+release-*/
+/dist/
+/probe.obj
+
+# Secrets and signing material
+*.pfx
+*.cer
+*.pass
+*.key
+*.pem
+signing/

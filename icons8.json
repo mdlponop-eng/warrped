@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "icons": {
+    "pack": "m_outlined",
+    "sizes": [
+      14,
+      16,
+      18,
+      22,
+      26
+    ],
+    "color": "currentColor",
+    "items": {
+      "home-page": {
+        "id": "83246",
+        "commonName": "home-page",
+        "file": "assets/icons/home-page.png"
+      },
+      "apps": {
+        "id": "iC7AIpEPSuY6",
+        "commonName": "apps",
+        "file": "assets/icons/apps.png"
+      },
+      "globe": {
+        "id": "89777",
+        "commonName": "globe",
+        "file": "assets/icons/globe.png"
+      },
+      "log": {
+        "id": "111942",
+        "commonName": "log",
+        "file": "assets/icons/log.png"
+      },
+      "settings": {
+        "id": "82535",
+        "commonName": "settings",
+        "file": "assets/icons/settings.png"
+      },
+      "refresh": {
+        "id": "85469",
+        "commonName": "refresh",
+        "file": "assets/icons/refresh.png"
+      },
+      "opened-folder": {
+        "id": "82760",
+        "commonName": "opened-folder",
+        "file": "assets/icons/opened-folder.png"
+      },
+      "trash": {
+        "id": "85081",
+        "commonName": "trash",
+        "file": "assets/icons/trash.png"
+      },
+      "play": {
+        "id": "85061",
+        "commonName": "play",
+        "file": "assets/icons/play.png"
+      },
+      "plus": {
+        "id": "85479",
+        "commonName": "plus",
+        "file": "assets/icons/plus.png"
+      },
+      "chevron-right": {
+        "id": "85770",
+        "commonName": "chevron-right",
+        "file": "assets/icons/chevron-right.png"
+      },
+      "security-checked": {
+        "id": "85778",
+        "commonName": "security-checked",
+        "file": "assets/icons/security-checked.png"
+      },
+      "error": {
+        "id": "82783",
+        "commonName": "error",
+        "file": "assets/icons/error.png"
+      },
+      "info": {
+        "id": "82742",
+        "commonName": "info",
+        "file": "assets/icons/info.png"
+      },
+      "do-not-disturb-2": {
+        "id": "96205",
+        "commonName": "do-not-disturb-2",
+        "file": "assets/icons/do-not-disturb-2.png"
+      },
+      "sun": {
+        "id": "82718",
+        "commonName": "sun",
+        "file": "assets/icons/sun.png"
+      },
+      "lightning-bolt": {
+        "id": "86554",
+        "commonName": "lightning-bolt",
+        "file": "assets/icons/lightning-bolt.png"
+      },
+      "link": {
+        "id": "85777",
+        "commonName": "link",
+        "file": "assets/icons/link.png"
+      },
+      "right": {
+        "id": "85463",
+        "commonName": "right",
+        "file": "assets/icons/right.png"
+      },
+      "graph": {
+        "id": "98027",
+        "commonName": "graph",
+        "file": "assets/icons/graph.png"
+      },
+      "list": {
+        "id": "82758",
+        "commonName": "list",
+        "file": "assets/icons/list.png"
+      },
+      "network": {
+        "id": "87529",
+        "commonName": "network",
+        "file": "assets/icons/network.png"
+      },
+      "color-mode": {
+        "id": "99425",
+        "commonName": "color-mode",
+        "file": "assets/icons/color-mode.png"
+      },
+      "workstation": {
+        "id": "85944",
+        "commonName": "workstation",
+        "file": "assets/icons/workstation.png"
+      },
+      "document": {
+        "id": "82775",
+        "commonName": "document",
+        "file": "assets/icons/document.png"
+      },
+      "lock": {
+        "id": "82747",
+        "commonName": "lock",
+        "file": "assets/icons/lock.png"
+      },
+      "console": {
+        "id": "120387",
+        "commonName": "console",
+        "file": "assets/icons/console.png"
+      },
+      "sparkles": {
+        "id": "7FRSm1RlZ1SV",
+        "commonName": "sparkles",
+        "file": "assets/icons/sparkles.png"
+      },
+      "copy": {
+        "id": "86206",
+        "commonName": "copy",
+        "file": "assets/icons/copy.png"
+      },
+      "activity": {
+        "id": "P2EvRdzn4WPY",
+        "commonName": "activity",
+        "file": "assets/icons/activity.png"
+      },
+      "layers": {
+        "id": "113299",
+        "commonName": "layers",
+        "file": "assets/icons/layers.png"
+      }
+    }
+  }
+}
